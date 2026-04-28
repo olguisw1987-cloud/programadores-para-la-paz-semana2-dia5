@@ -1,8 +1,8 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Olga Rojas
+Fecha: 8:16
+Nombre de la rama:olga_rojas
 
 1. ¿El formulario tiene un título claro?
 Respuesta:
